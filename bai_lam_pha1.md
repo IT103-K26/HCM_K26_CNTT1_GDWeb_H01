@@ -3,7 +3,7 @@
 - **Mã đề:** 04
 - **Họ tên: Phan Gia Hiển**
 - **Lớp: CNTT1**
-- **Link repository:**
+- **Link repository: https://github.com/IT103-K26/HCM_K26_CNTT1_GDWeb_H01.git **
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…): Chrome**
 
